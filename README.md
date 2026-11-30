@@ -99,6 +99,7 @@
 | Tool | Description | License | GitHub |
 |------|-------------|---------|--------|
 | [Uptime Kuma](https://uptime.kuma.pet) | Beautiful self-hosted uptime monitoring — HTTP, TCP, DNS, and more | MIT | [GitHub](https://github.com/louislam/uptime-kuma) |
+| [SiteWatcher](https://monitoring.kurkov.dev/demo) | Self-hosted website monitoring for operators who want uptime, TLS and domain expiry checks with a public status page | MIT | [GitHub](https://github.com/NikKurkov/sitewatcher) |
 | [Grafana](https://grafana.com) | The standard for metrics dashboards — visualize data from Prometheus, InfluxDB, and more | AGPL-3.0 | [GitHub](https://github.com/grafana/grafana) |
 | [Netdata](https://www.netdata.cloud) | Real-time server monitoring — instant metrics, zero configuration | GPL-3.0 | [GitHub](https://github.com/netdata/netdata) |
 | [Plausible](https://plausible.io) | Privacy-friendly Google Analytics alternative — lightweight, GDPR-compliant | AGPL-3.0 | [GitHub](https://github.com/plausible/analytics) |
