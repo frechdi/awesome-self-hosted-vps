@@ -89,6 +89,7 @@
 | [Woodpecker CI](https://woodpecker-ci.org) | Drone fork that stayed open — community-driven CI/CD with Docker | Apache-2.0 | [GitHub](https://github.com/woodpecker-ci/woodpecker) |
 | [n8n](https://n8n.io) | Workflow automation with 400+ integrations and native AI nodes | Fair-code | [GitHub](https://github.com/n8n-io/n8n) |
 | [Dify](https://dify.ai) | LLM app development platform — RAG, AI agents, and production APIs self-hosted | Apache-2.0 | [GitHub](https://github.com/langgenius/dify) |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | Self-hosted AI API gateway for teams that want one OpenAI- and Anthropic-compatible endpoint in front of upstream model providers, with key-pool failover, rate limits, and prepaid usage billing | MIT | [GitHub](https://github.com/ai-dashboad/ai-panel) |
 
 ---
 
