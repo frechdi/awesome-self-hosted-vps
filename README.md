@@ -136,6 +136,7 @@
 | [OVHcloud](https://www.ovhcloud.com) | European data sovereignty — GDPR by default, bare metal options | From €3.59/mo | Good choice for privacy-conscious self-hosters |
 | [Netcup](https://www.netcup.de) | Hidden gem in Europe — excellent specs at low prices | From €3.99/mo | Root servers with dedicated resources, very reliable |
 | [Oracle Cloud](https://www.oracle.com/cloud/free/) | Always-free tier — 4 ARM cores, 24GB RAM for life | Free tier available | ARM instances are excellent for lightweight self-hosting |
+| [TovaHub](https://tovahub.com/pricing/) | Self-hosters who fund a USD balance with USDC or USDT | From $9.90/mo (EU, checked 2026-12-26) | Core 4 has 4 vCPUs, 8 GB RAM and a 200 Mbit/s port. Self-managed Linux only. Unused credit cannot be withdrawn. |
 
 ---
 
